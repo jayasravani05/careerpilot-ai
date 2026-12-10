@@ -1,0 +1,38 @@
+[
+  {
+    "id": "eval_01",
+    "question": "Which required skills from the Generative AI Engineer job description are verified by practical projects or experience in the resume?",
+    "ground_truth": "Python is verified by the Customer Review Sentiment Analysis project, the Sales Dashboard project, and the Data Science Intern summary. Git is listed in the Skills section without project proof, and Streamlit is demonstrated in the Sales Dashboard project.",
+    "expected_sources": ["resume", "job_description"]
+  },
+  {
+    "id": "eval_02",
+    "question": "Does the candidate have verified experience with LangChain and LangGraph for this Generative AI Engineer role?",
+    "ground_truth": "No. Neither LangChain (a required skill) nor LangGraph (a preferred skill) appears anywhere in the candidate's resume.",
+    "expected_sources": ["resume", "job_description"]
+  },
+  {
+    "id": "eval_03",
+    "question": "How should the candidate's chatbot project be classified with respect to the RAG and AI Agents requirements?",
+    "ground_truth": "It should be classified as Partial at best because the resume only shows a basic chatbot using rule-based Python logic and basic NLP, with no demonstrated production RAG, vector database, embeddings, or tool-calling agent experience.",
+    "expected_sources": ["resume", "job_description"]
+  },
+  {
+    "id": "eval_04",
+    "question": "Which preferred skills from the job description appear in the resume, and what evidence exists for them?",
+    "ground_truth": "SQL appears in the Skills section of the resume, though without project or internship details proving practical SQL usage. LangGraph, AWS Bedrock or Azure OpenAI, and Docker are missing from the resume.",
+    "expected_sources": ["resume", "job_description"]
+  },
+  {
+    "id": "eval_05",
+    "question": "What are the highest-priority technical gaps the candidate must address to qualify for the Generative AI Engineer responsibilities?",
+    "ground_truth": "The critical required gaps are LangChain, RAG with embeddings and vector databases, Generative AI and LLM fundamentals, prompt engineering, API development such as FastAPI, AI agents with tool calling and memory, and LLM evaluation.",
+    "expected_sources": ["resume", "job_description"]
+  },
+  {
+    "id": "eval_06",
+    "question": "Based on the candidate's existing Streamlit and Python background, what targeted project would best bridge the gap to the Generative AI Engineer role?",
+    "ground_truth": "Upgrading or building a Python and Streamlit application into a full RAG and tool-calling agent system using LangChain, ChromaDB embeddings, FastAPI endpoints, and an LLM evaluation pipeline directly addresses the core job responsibilities.",
+    "expected_sources": ["resume", "job_description"]
+  }
+]

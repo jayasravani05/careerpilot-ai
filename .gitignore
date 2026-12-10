@@ -1,0 +1,31 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches & test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Vector databases & local persistence
+career_coach_chroma_db/
+storage/
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary & OS files
+tmp/
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
